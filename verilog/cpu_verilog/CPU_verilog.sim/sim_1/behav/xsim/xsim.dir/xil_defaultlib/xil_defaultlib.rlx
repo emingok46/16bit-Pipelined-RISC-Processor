@@ -1,0 +1,20 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/LENOVO/Downloads/cpu_verilog/ALU.v,1768326016,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/ALU_control.v,,alu,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/ALU_control.v,1768325773,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/control_unit.v,,alu_control,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/CPU_verilog.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/control_unit.v,1768317040,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/cpu.v,,control_unit,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/cpu.v,1768387888,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/data_memory.v,,cpu,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/cpu_tb.v,1768410531,verilog,,,,cpu_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/data_memory.v,1768413545,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/ex_mem_reg.v,,data_memory,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/ex_mem_reg.v,1768326260,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/forwarding_unit.v,,ex_mem_reg,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/forwarding_unit.v,1768325416,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/hazard_detection_unit.v,,forwarding_unit,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/hazard_detection_unit.v,1765542284,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/id_ex_reg.v,,hazard_detection_unit,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/id_ex_reg.v,1768313854,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/if_id_reg.v,,id_ex_reg,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/if_id_reg.v,1768310832,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/instruction_memory.v,,if_id_reg,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/instruction_memory.v,1768414013,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/mem_wb_reg.v,,instruction_memory,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/mem_wb_reg.v,1768326964,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/program_counter.v,,mem_wb_reg,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/program_counter.v,1768308580,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/register_file.v,,program_counter,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/LENOVO/Downloads/cpu_verilog/register_file.v,1768311316,verilog,,C:/Users/LENOVO/Downloads/cpu_verilog/cpu_tb.v,,register_file,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

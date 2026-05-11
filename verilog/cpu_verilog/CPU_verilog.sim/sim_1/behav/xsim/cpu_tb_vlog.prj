@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../ALU.v" \
+"../../../../ALU_control.v" \
+"../../../../control_unit.v" \
+"../../../../cpu.v" \
+"../../../../data_memory.v" \
+"../../../../ex_mem_reg.v" \
+"../../../../forwarding_unit.v" \
+"../../../../hazard_detection_unit.v" \
+"../../../../id_ex_reg.v" \
+"../../../../if_id_reg.v" \
+"../../../../instruction_memory.v" \
+"../../../../mem_wb_reg.v" \
+"../../../../program_counter.v" \
+"../../../../register_file.v" \
+"../../../../cpu_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

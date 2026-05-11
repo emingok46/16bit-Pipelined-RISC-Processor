@@ -1,0 +1,822 @@
+$date
+   Mon Jan 12 12:40:53 2026
+$end
+
+$version
+  2025.2
+  $dumpfile ("cpu.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module cpu_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 16 % pc_current_IF [15:0] $end
+$var wire 16 & pc_next_IF [15:0] $end
+$var wire 16 ' pc_plus_1_IF [15:0] $end
+$var wire 16 ( instruction_IF [15:0] $end
+$var wire 1 ) flush_wire $end
+$var wire 1 * stall_wire $end
+$var wire 16 + pc_ID [15:0] $end
+$var wire 16 , instruction_ID [15:0] $end
+$var wire 16 - read_data1_ID [15:0] $end
+$var wire 16 . read_data2_ID [15:0] $end
+$var wire 16 / immediate_extended_ID [15:0] $end
+$var wire 16 0 jump_target_ID [15:0] $end
+$var wire 3 1 rs_ID [2:0] $end
+$var wire 3 2 rt_ID [2:0] $end
+$var wire 3 3 rd_ID [2:0] $end
+$var wire 1 4 reg_dst_ctrl $end
+$var wire 1 5 branch_ctrl $end
+$var wire 1 6 branch_ne_ctrl $end
+$var wire 1 7 mem_read_ctrl $end
+$var wire 1 8 mem_to_reg_ctrl $end
+$var wire 1 9 mem_write_ctrl $end
+$var wire 1 : alu_src_ctrl $end
+$var wire 1 ; reg_write_ctrl $end
+$var wire 2 < alu_op_ctrl [1:0] $end
+$var wire 1 = jump_ID $end
+$var wire 1 > jal_mode_ID $end
+$var wire 1 ? jr_mode_ID $end
+$var wire 16 @ pc_EX [15:0] $end
+$var wire 16 A read_data1_EX [15:0] $end
+$var wire 16 B read_data2_EX [15:0] $end
+$var wire 16 C immediate_EX [15:0] $end
+$var wire 3 D rs_EX [2:0] $end
+$var wire 3 E rt_EX [2:0] $end
+$var wire 3 F rd_EX [2:0] $end
+$var wire 3 G write_reg_dest_EX [2:0] $end
+$var wire 16 H alu_operand1 [15:0] $end
+$var wire 16 I alu_operand2 [15:0] $end
+$var wire 16 J forwarded_data2 [15:0] $end
+$var wire 16 K alu_result_EX [15:0] $end
+$var wire 3 L alu_control_signal [2:0] $end
+$var wire 2 M forward_a_signal [1:0] $end
+$var wire 2 N forward_b_signal [1:0] $end
+$var wire 1 O reg_write_EX $end
+$var wire 1 P mem_to_reg_EX $end
+$var wire 1 Q mem_read_EX $end
+$var wire 1 R mem_write_EX $end
+$var wire 1 S branch_EX $end
+$var wire 1 T branch_ne_EX $end
+$var wire 1 U alu_src_EX $end
+$var wire 1 V reg_dst_EX $end
+$var wire 1 W jal_mode_EX $end
+$var wire 1 X zero_flag_EX $end
+$var wire 16 Y alu_result_MEM [15:0] $end
+$var wire 16 Z write_data_MEM [15:0] $end
+$var wire 16 [ pc_MEM [15:0] $end
+$var wire 16 \ mem_read_data_MEM [15:0] $end
+$var wire 3 ] write_reg_MEM [2:0] $end
+$var wire 1 ^ reg_write_MEM $end
+$var wire 1 _ mem_to_reg_MEM $end
+$var wire 1 ` mem_read_MEM $end
+$var wire 1 a mem_write_MEM $end
+$var wire 1 b branch_MEM $end
+$var wire 1 c branch_ne_MEM $end
+$var wire 1 d zero_flag_MEM $end
+$var wire 1 e jal_mode_MEM $end
+$var wire 1 f branch_taken $end
+$var wire 16 g mem_read_data_WB [15:0] $end
+$var wire 16 h alu_result_WB [15:0] $end
+$var wire 16 i pc_WB [15:0] $end
+$var wire 16 j write_data_final_WB [15:0] $end
+$var wire 3 k write_reg_WB [2:0] $end
+$var wire 3 l final_write_reg_WB [2:0] $end
+$var wire 1 m reg_write_WB $end
+$var wire 1 n mem_to_reg_WB $end
+$var wire 1 o jal_mode_WB $end
+$var wire 1 p alu_op_EX $end
+$scope module PC $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 * stall $end
+$var wire 16 & next_pc [15:0] $end
+$var wire 1 q pc_write_en $end
+$var reg 16 r pc_out [15:0] $end
+$upscope $end
+$scope module IM $end
+$var wire 16 % address [15:0] $end
+$var reg 16 s instruction [15:0] $end
+$upscope $end
+$scope module IF_ID_Pipeline $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 ) flush $end
+$var wire 1 * stall $end
+$var wire 16 ' pc_in [15:0] $end
+$var wire 16 ( instr_in [15:0] $end
+$var reg 16 t pc_out [15:0] $end
+$var reg 16 u instr_out [15:0] $end
+$upscope $end
+$scope module CU $end
+$var wire 4 v opcode [15:12] $end
+$var reg 1 w reg_dst $end
+$var reg 1 x branch $end
+$var reg 1 y branch_ne $end
+$var reg 1 z mem_read $end
+$var reg 1 { mem_to_reg $end
+$var reg 2 | alu_op [1:0] $end
+$var reg 1 } mem_write $end
+$var reg 1 ~ alu_src $end
+$var reg 1 !! reg_write $end
+$var reg 1 "! jump $end
+$var reg 1 #! jal_mode $end
+$upscope $end
+$scope module AC_ID $end
+$var wire 2 < alu_op [1:0] $end
+$var wire 3 $! funct [2:0] $end
+$var reg 3 %! alu_ctrl [2:0] $end
+$var reg 1 &! jr_mode $end
+$upscope $end
+$scope module RF $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 m reg_write_en $end
+$var wire 3 1 read_reg1 [2:0] $end
+$var wire 3 2 read_reg2 [2:0] $end
+$var wire 3 l write_reg [2:0] $end
+$var wire 16 j write_data [15:0] $end
+$var wire 16 - read_data1 [15:0] $end
+$var wire 16 . read_data2 [15:0] $end
+$var integer 32 '! i [31:0] $end
+$upscope $end
+$scope module ID_EX_Pipeline $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 ) flush $end
+$var wire 1 ; reg_write_in $end
+$var wire 1 8 mem_to_reg_in $end
+$var wire 1 7 mem_read_in $end
+$var wire 1 9 mem_write_in $end
+$var wire 1 5 branch_in $end
+$var wire 1 6 branch_ne_in $end
+$var wire 1 : alu_src_in $end
+$var wire 1 4 reg_dst_in $end
+$var wire 2 < alu_op_in [1:0] $end
+$var wire 1 > jal_mode_in $end
+$var wire 16 + pc_in [15:0] $end
+$var wire 16 - read_data1_in [15:0] $end
+$var wire 16 . read_data2_in [15:0] $end
+$var wire 16 / immediate_in [15:0] $end
+$var wire 3 1 rs_in [2:0] $end
+$var wire 3 2 rt_in [2:0] $end
+$var wire 3 3 rd_in [2:0] $end
+$var reg 1 (! reg_write_out $end
+$var reg 1 )! mem_to_reg_out $end
+$var reg 1 *! mem_read_out $end
+$var reg 1 +! mem_write_out $end
+$var reg 1 ,! branch_out $end
+$var reg 1 -! branch_ne_out $end
+$var reg 1 .! alu_src_out $end
+$var reg 1 /! reg_dst_out $end
+$var reg 2 0! alu_op_out [1:0] $end
+$var reg 1 1! jal_mode_out $end
+$var reg 16 2! pc_out [15:0] $end
+$var reg 16 3! read_data1_out [15:0] $end
+$var reg 16 4! read_data2_out [15:0] $end
+$var reg 16 5! immediate_out [15:0] $end
+$var reg 3 6! rs_out [2:0] $end
+$var reg 3 7! rt_out [2:0] $end
+$var reg 3 8! rd_out [2:0] $end
+$upscope $end
+$scope module AC_EX $end
+$var wire 2 9! alu_op [1:0] $end
+$var wire 3 :! funct [2:0] $end
+$var reg 3 ;! alu_ctrl [2:0] $end
+$var reg 1 <! jr_mode $end
+$upscope $end
+$scope module MAIN_ALU $end
+$var wire 16 H a [15:0] $end
+$var wire 16 I b [15:0] $end
+$var wire 3 L alu_ctrl [2:0] $end
+$var reg 16 =! result [15:0] $end
+$var wire 1 X zero $end
+$upscope $end
+$scope module EX_MEM_Pipeline $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 O reg_write_in $end
+$var wire 1 P mem_to_reg_in $end
+$var wire 1 Q mem_read_in $end
+$var wire 1 R mem_write_in $end
+$var wire 1 S branch_in $end
+$var wire 1 T branch_ne_in $end
+$var wire 1 W jal_mode_in $end
+$var wire 16 @ pc_in [15:0] $end
+$var wire 16 K alu_result_in [15:0] $end
+$var wire 16 J write_data_in [15:0] $end
+$var wire 3 G write_reg_in [2:0] $end
+$var wire 1 X zero_in $end
+$var reg 1 >! reg_write_out $end
+$var reg 1 ?! mem_to_reg_out $end
+$var reg 1 @! mem_read_out $end
+$var reg 1 A! mem_write_out $end
+$var reg 1 B! branch_out $end
+$var reg 1 C! branch_ne_out $end
+$var reg 1 D! jal_mode_out $end
+$var reg 16 E! pc_out [15:0] $end
+$var reg 16 F! alu_result_out [15:0] $end
+$var reg 16 G! write_data_out [15:0] $end
+$var reg 3 H! write_reg_out [2:0] $end
+$var reg 1 I! zero_out $end
+$upscope $end
+$scope module DM $end
+$var wire 1 # clk $end
+$var wire 1 a mem_write_en $end
+$var wire 1 ` mem_read_en $end
+$var wire 16 Y address [15:0] $end
+$var wire 16 Z write_data [15:0] $end
+$var wire 16 \ read_data [15:0] $end
+$upscope $end
+$scope module MEM_WB_Pipeline $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 ^ reg_write_in $end
+$var wire 1 _ mem_to_reg_in $end
+$var wire 1 e jal_mode_in $end
+$var wire 16 [ pc_in [15:0] $end
+$var wire 16 \ mem_read_data_in [15:0] $end
+$var wire 16 Y alu_result_in [15:0] $end
+$var wire 3 ] write_reg_in [2:0] $end
+$var reg 1 J! reg_write_out $end
+$var reg 1 K! mem_to_reg_out $end
+$var reg 1 L! jal_mode_out $end
+$var reg 16 M! pc_out [15:0] $end
+$var reg 16 N! mem_read_data_out [15:0] $end
+$var reg 16 O! alu_result_out [15:0] $end
+$var reg 3 P! write_reg_out [2:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+1!!
+1"
+0"!
+0#
+0#!
+1$
+b0 $!
+b0 %
+b0 %!
+b1 &
+0&!
+b1 '
+b1000 '!
+b1001001000000101 (
+0(!
+0)
+0)!
+z*
+0*!
+b0 +
+0+!
+b0 ,
+0,!
+b0 -
+0-!
+b0 .
+0.!
+b0 /
+0/!
+b0 0
+b0 0!
+b0 1
+01!
+b0 2
+b0 2!
+b0 3
+b0 3!
+14
+b0 4!
+05
+b0 5!
+06
+b0 6!
+07
+b0 7!
+08
+b0 8!
+09
+bz0 9!
+0:
+b0 :!
+1;
+b0 ;!
+b10 <
+0<!
+0=
+b0 =!
+0>
+0>!
+0?
+0?!
+b0 @
+0@!
+b0 A
+0A!
+b0 B
+0B!
+b0 C
+0C!
+b0 D
+0D!
+b0 E
+b0 E!
+b0 F
+b0 F!
+b0 G
+b0 G!
+b0 H
+b0 H!
+b0 I
+0I!
+b0 J
+0J!
+b0 K
+0K!
+b0 L
+0L!
+b0 M
+b0 M!
+b0 N
+b0 N!
+0O
+b0 O!
+0P
+b0 P!
+0Q
+0R
+0S
+0T
+0U
+0V
+0W
+1X
+b0 Y
+b0 Z
+b0 [
+b0 \
+b0 ]
+0^
+0_
+0`
+0a
+0b
+0c
+0d
+0e
+0f
+b0 g
+b0 h
+b0 i
+b0 j
+b0 k
+b0 l
+0m
+0n
+0o
+0p
+zq
+b0 r
+b1001001000000101 s
+b0 t
+b0 u
+b0 v
+1w
+0x
+0y
+0z
+0{
+b10 |
+0}
+0~
+$end
+
+#5000
+1!
+1#
+b1000 '!
+
+#10000
+0!
+0"
+0#
+0$
+
+#15000
+1!
+1#
+1(!
+1/!
+b10 0!
+1I!
+1O
+1V
+1d
+
+#20000
+0!
+0#
+
+#25000
+1!
+1#
+1>!
+1^
+
+#30000
+0!
+0#
+
+#35000
+1!
+1#
+1J!
+1m
+
+#40000
+0!
+0#
+
+#45000
+1!
+1#
+
+#50000
+0!
+0#
+
+#55000
+1!
+1#
+
+#60000
+0!
+0#
+
+#65000
+1!
+1#
+
+#70000
+0!
+0#
+
+#75000
+1!
+1#
+
+#80000
+0!
+0#
+
+#85000
+1!
+1#
+
+#90000
+0!
+0#
+
+#95000
+1!
+1#
+
+#100000
+0!
+0#
+
+#105000
+1!
+1#
+
+#110000
+0!
+0#
+
+#115000
+1!
+1#
+
+#120000
+0!
+0#
+
+#125000
+1!
+1#
+
+#130000
+0!
+0#
+
+#135000
+1!
+1#
+
+#140000
+0!
+0#
+
+#145000
+1!
+1#
+
+#150000
+0!
+0#
+
+#155000
+1!
+1#
+
+#160000
+0!
+0#
+
+#165000
+1!
+1#
+
+#170000
+0!
+0#
+
+#175000
+1!
+1#
+
+#180000
+0!
+0#
+
+#185000
+1!
+1#
+
+#190000
+0!
+0#
+
+#195000
+1!
+1#
+
+#200000
+0!
+0#
+
+#205000
+1!
+1#
+
+#210000
+0!
+0#
+
+#215000
+1!
+1#
+
+#220000
+0!
+0#
+
+#225000
+1!
+1#
+
+#230000
+0!
+0#
+
+#235000
+1!
+1#
+
+#240000
+0!
+0#
+
+#245000
+1!
+1#
+
+#250000
+0!
+0#
+
+#255000
+1!
+1#
+
+#260000
+0!
+0#
+
+#265000
+1!
+1#
+
+#270000
+0!
+0#
+
+#275000
+1!
+1#
+
+#280000
+0!
+0#
+
+#285000
+1!
+1#
+
+#290000
+0!
+0#
+
+#295000
+1!
+1#
+
+#300000
+0!
+0#
+
+#305000
+1!
+1#
+
+#310000
+0!
+0#
+
+#315000
+1!
+1#
+
+#320000
+0!
+0#
+
+#325000
+1!
+1#
+
+#330000
+0!
+0#
+
+#335000
+1!
+1#
+
+#340000
+0!
+0#
+
+#345000
+1!
+1#
+
+#350000
+0!
+0#
+
+#355000
+1!
+1#
+
+#360000
+0!
+0#
+
+#365000
+1!
+1#
+
+#370000
+0!
+0#
+
+#375000
+1!
+1#
+
+#380000
+0!
+0#
+
+#385000
+1!
+1#
+
+#390000
+0!
+0#
+
+#395000
+1!
+1#
+
+#400000
+0!
+0#
+
+#405000
+1!
+1#
+
+#410000
+0!
+0#
+
+#415000
+1!
+1#
+
+#420000
+0!
+0#
+
+#425000
+1!
+1#
+
+#430000
+0!
+0#
+
+#435000
+1!
+1#
+
+#440000
+0!
+0#
+
+#445000
+1!
+1#
+
+#450000
+0!
+0#
+
+#455000
+1!
+1#
+
+#460000
+0!
+0#
+
+#465000
+1!
+1#
+
+#470000
+0!
+0#
+
+#475000
+1!
+1#
+
+#480000
+0!
+0#
+
+#485000
+1!
+1#
+
+#490000
+0!
+0#
+
+#495000
+1!
+1#
+
+#500000
+0!
+0#
+
+#505000
+1!
+1#

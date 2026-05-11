@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="cpu_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="cpu_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="109.401 ns"></ZoomEndTime>
+      <Cursor1Time time="8.400 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="341"></NameColumnWidth>
+      <ValueColumnWidth column_width="101"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="109" />
+   <wvobject fp_name="/cpu_tb/uut/PC/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/PC/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/PC/stall" type="logic">
+      <obj_property name="ElementShortName">stall</obj_property>
+      <obj_property name="ObjectShortName">stall</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/PC/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/PC/next_pc" type="array">
+      <obj_property name="ElementShortName">next_pc[15:0]</obj_property>
+      <obj_property name="ObjectShortName">next_pc[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IM/address" type="array">
+      <obj_property name="ElementShortName">address[15:0]</obj_property>
+      <obj_property name="ObjectShortName">address[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IM/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[15:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IM/memory" type="array">
+      <obj_property name="ElementShortName">memory[0:255][15:0]</obj_property>
+      <obj_property name="ObjectShortName">memory[0:255][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IF_ID_Pipeline/flush" type="logic">
+      <obj_property name="ElementShortName">flush</obj_property>
+      <obj_property name="ObjectShortName">flush</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IF_ID_Pipeline/pc_in" type="array">
+      <obj_property name="ElementShortName">pc_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_in[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IF_ID_Pipeline/instr_in" type="array">
+      <obj_property name="ElementShortName">instr_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_in[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IF_ID_Pipeline/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/IF_ID_Pipeline/instr_out" type="array">
+      <obj_property name="ElementShortName">instr_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_out[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/opcode" type="array">
+      <obj_property name="ElementShortName">opcode[3:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/reg_dst" type="logic">
+      <obj_property name="ElementShortName">reg_dst</obj_property>
+      <obj_property name="ObjectShortName">reg_dst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/branch" type="logic">
+      <obj_property name="ElementShortName">branch</obj_property>
+      <obj_property name="ObjectShortName">branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/branch_ne" type="logic">
+      <obj_property name="ElementShortName">branch_ne</obj_property>
+      <obj_property name="ObjectShortName">branch_ne</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/mem_read" type="logic">
+      <obj_property name="ElementShortName">mem_read</obj_property>
+      <obj_property name="ObjectShortName">mem_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/mem_to_reg" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[1:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/mem_write" type="logic">
+      <obj_property name="ElementShortName">mem_write</obj_property>
+      <obj_property name="ObjectShortName">mem_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/alu_src" type="logic">
+      <obj_property name="ElementShortName">alu_src</obj_property>
+      <obj_property name="ObjectShortName">alu_src</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/reg_write" type="logic">
+      <obj_property name="ElementShortName">reg_write</obj_property>
+      <obj_property name="ObjectShortName">reg_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/jump" type="logic">
+      <obj_property name="ElementShortName">jump</obj_property>
+      <obj_property name="ObjectShortName">jump</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/CU/jal_mode" type="logic">
+      <obj_property name="ElementShortName">jal_mode</obj_property>
+      <obj_property name="ObjectShortName">jal_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_ID/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[1:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_ID/funct" type="array">
+      <obj_property name="ElementShortName">funct[2:0]</obj_property>
+      <obj_property name="ObjectShortName">funct[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_ID/alu_ctrl" type="array">
+      <obj_property name="ElementShortName">alu_ctrl[2:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_ctrl[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_ID/jr_mode" type="logic">
+      <obj_property name="ElementShortName">jr_mode</obj_property>
+      <obj_property name="ObjectShortName">jr_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/HU/rs_ID" type="array">
+      <obj_property name="ElementShortName">rs_ID[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rs_ID[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/HU/rt_ID" type="array">
+      <obj_property name="ElementShortName">rt_ID[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rt_ID[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/HU/rt_EX" type="array">
+      <obj_property name="ElementShortName">rt_EX[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rt_EX[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/HU/mem_read_EX" type="logic">
+      <obj_property name="ElementShortName">mem_read_EX</obj_property>
+      <obj_property name="ObjectShortName">mem_read_EX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/HU/stall" type="logic">
+      <obj_property name="ElementShortName">stall</obj_property>
+      <obj_property name="ObjectShortName">stall</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/reg_write_en" type="logic">
+      <obj_property name="ElementShortName">reg_write_en</obj_property>
+      <obj_property name="ObjectShortName">reg_write_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/read_reg1" type="array">
+      <obj_property name="ElementShortName">read_reg1[2:0]</obj_property>
+      <obj_property name="ObjectShortName">read_reg1[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/read_reg2" type="array">
+      <obj_property name="ElementShortName">read_reg2[2:0]</obj_property>
+      <obj_property name="ObjectShortName">read_reg2[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/write_reg" type="array">
+      <obj_property name="ElementShortName">write_reg[2:0]</obj_property>
+      <obj_property name="ObjectShortName">write_reg[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[15:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/read_data1" type="array">
+      <obj_property name="ElementShortName">read_data1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data1[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/read_data2" type="array">
+      <obj_property name="ElementShortName">read_data2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data2[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/RF/registers" type="array">
+      <obj_property name="ElementShortName">registers[0:7][15:0]</obj_property>
+      <obj_property name="ObjectShortName">registers[0:7][15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/reg_write_in" type="logic">
+      <obj_property name="ElementShortName">reg_write_in</obj_property>
+      <obj_property name="ObjectShortName">reg_write_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/mem_to_reg_in" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg_in</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/mem_read_in" type="logic">
+      <obj_property name="ElementShortName">mem_read_in</obj_property>
+      <obj_property name="ObjectShortName">mem_read_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/mem_write_in" type="logic">
+      <obj_property name="ElementShortName">mem_write_in</obj_property>
+      <obj_property name="ObjectShortName">mem_write_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/branch_in" type="logic">
+      <obj_property name="ElementShortName">branch_in</obj_property>
+      <obj_property name="ObjectShortName">branch_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/branch_ne_in" type="logic">
+      <obj_property name="ElementShortName">branch_ne_in</obj_property>
+      <obj_property name="ObjectShortName">branch_ne_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/jal_mode_in" type="logic">
+      <obj_property name="ElementShortName">jal_mode_in</obj_property>
+      <obj_property name="ObjectShortName">jal_mode_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/alu_src_in" type="logic">
+      <obj_property name="ElementShortName">alu_src_in</obj_property>
+      <obj_property name="ObjectShortName">alu_src_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/reg_dst_in" type="logic">
+      <obj_property name="ElementShortName">reg_dst_in</obj_property>
+      <obj_property name="ObjectShortName">reg_dst_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/alu_op_in" type="array">
+      <obj_property name="ElementShortName">alu_op_in[1:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op_in[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/pc_in" type="array">
+      <obj_property name="ElementShortName">pc_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/read_data1_in" type="array">
+      <obj_property name="ElementShortName">read_data1_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data1_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/read_data2_in" type="array">
+      <obj_property name="ElementShortName">read_data2_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data2_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/immediate_in" type="array">
+      <obj_property name="ElementShortName">immediate_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">immediate_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/rs_in" type="array">
+      <obj_property name="ElementShortName">rs_in[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rs_in[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/rt_in" type="array">
+      <obj_property name="ElementShortName">rt_in[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rt_in[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/rd_in" type="array">
+      <obj_property name="ElementShortName">rd_in[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_in[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/reg_write_out" type="logic">
+      <obj_property name="ElementShortName">reg_write_out</obj_property>
+      <obj_property name="ObjectShortName">reg_write_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/mem_to_reg_out" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg_out</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/mem_read_out" type="logic">
+      <obj_property name="ElementShortName">mem_read_out</obj_property>
+      <obj_property name="ObjectShortName">mem_read_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/mem_write_out" type="logic">
+      <obj_property name="ElementShortName">mem_write_out</obj_property>
+      <obj_property name="ObjectShortName">mem_write_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/branch_out" type="logic">
+      <obj_property name="ElementShortName">branch_out</obj_property>
+      <obj_property name="ObjectShortName">branch_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/branch_ne_out" type="logic">
+      <obj_property name="ElementShortName">branch_ne_out</obj_property>
+      <obj_property name="ObjectShortName">branch_ne_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/jal_mode_out" type="logic">
+      <obj_property name="ElementShortName">jal_mode_out</obj_property>
+      <obj_property name="ObjectShortName">jal_mode_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/alu_src_out" type="logic">
+      <obj_property name="ElementShortName">alu_src_out</obj_property>
+      <obj_property name="ObjectShortName">alu_src_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/reg_dst_out" type="logic">
+      <obj_property name="ElementShortName">reg_dst_out</obj_property>
+      <obj_property name="ObjectShortName">reg_dst_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/alu_op_out" type="array">
+      <obj_property name="ElementShortName">alu_op_out[1:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op_out[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/read_data1_out" type="array">
+      <obj_property name="ElementShortName">read_data1_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data1_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/read_data2_out" type="array">
+      <obj_property name="ElementShortName">read_data2_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data2_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/immediate_out" type="array">
+      <obj_property name="ElementShortName">immediate_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">immediate_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/rs_out" type="array">
+      <obj_property name="ElementShortName">rs_out[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rs_out[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/rt_out" type="array">
+      <obj_property name="ElementShortName">rt_out[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rt_out[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/ID_EX_Pipeline/rd_out" type="array">
+      <obj_property name="ElementShortName">rd_out[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_out[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/rs_EX" type="array">
+      <obj_property name="ElementShortName">rs_EX[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rs_EX[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/rt_EX" type="array">
+      <obj_property name="ElementShortName">rt_EX[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rt_EX[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/write_reg_MEM" type="array">
+      <obj_property name="ElementShortName">write_reg_MEM[2:0]</obj_property>
+      <obj_property name="ObjectShortName">write_reg_MEM[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/reg_write_MEM" type="logic">
+      <obj_property name="ElementShortName">reg_write_MEM</obj_property>
+      <obj_property name="ObjectShortName">reg_write_MEM</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/write_reg_WB" type="array">
+      <obj_property name="ElementShortName">write_reg_WB[2:0]</obj_property>
+      <obj_property name="ObjectShortName">write_reg_WB[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/reg_write_WB" type="logic">
+      <obj_property name="ElementShortName">reg_write_WB</obj_property>
+      <obj_property name="ObjectShortName">reg_write_WB</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/forward_a" type="array">
+      <obj_property name="ElementShortName">forward_a[1:0]</obj_property>
+      <obj_property name="ObjectShortName">forward_a[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/FU/forward_b" type="array">
+      <obj_property name="ElementShortName">forward_b[1:0]</obj_property>
+      <obj_property name="ObjectShortName">forward_b[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_EX/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[1:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_EX/funct" type="array">
+      <obj_property name="ElementShortName">funct[2:0]</obj_property>
+      <obj_property name="ObjectShortName">funct[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_EX/alu_ctrl" type="array">
+      <obj_property name="ElementShortName">alu_ctrl[2:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_ctrl[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/AC_EX/jr_mode" type="logic">
+      <obj_property name="ElementShortName">jr_mode</obj_property>
+      <obj_property name="ObjectShortName">jr_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MAIN_ALU/a" type="array">
+      <obj_property name="ElementShortName">a[15:0]</obj_property>
+      <obj_property name="ObjectShortName">a[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MAIN_ALU/b" type="array">
+      <obj_property name="ElementShortName">b[15:0]</obj_property>
+      <obj_property name="ObjectShortName">b[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MAIN_ALU/alu_ctrl" type="array">
+      <obj_property name="ElementShortName">alu_ctrl[2:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_ctrl[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MAIN_ALU/result" type="array">
+      <obj_property name="ElementShortName">result[15:0]</obj_property>
+      <obj_property name="ObjectShortName">result[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MAIN_ALU/zero" type="logic">
+      <obj_property name="ElementShortName">zero</obj_property>
+      <obj_property name="ObjectShortName">zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/reg_write_in" type="logic">
+      <obj_property name="ElementShortName">reg_write_in</obj_property>
+      <obj_property name="ObjectShortName">reg_write_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/mem_to_reg_in" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg_in</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/jal_mode_in" type="logic">
+      <obj_property name="ElementShortName">jal_mode_in</obj_property>
+      <obj_property name="ObjectShortName">jal_mode_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/pc_in" type="array">
+      <obj_property name="ElementShortName">pc_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/mem_read_data_in" type="array">
+      <obj_property name="ElementShortName">mem_read_data_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_read_data_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/alu_result_in" type="array">
+      <obj_property name="ElementShortName">alu_result_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_result_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/write_reg_in" type="array">
+      <obj_property name="ElementShortName">write_reg_in[2:0]</obj_property>
+      <obj_property name="ObjectShortName">write_reg_in[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/reg_write_out" type="logic">
+      <obj_property name="ElementShortName">reg_write_out</obj_property>
+      <obj_property name="ObjectShortName">reg_write_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/mem_to_reg_out" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg_out</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/jal_mode_out" type="logic">
+      <obj_property name="ElementShortName">jal_mode_out</obj_property>
+      <obj_property name="ObjectShortName">jal_mode_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/mem_read_data_out" type="array">
+      <obj_property name="ElementShortName">mem_read_data_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_read_data_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/alu_result_out" type="array">
+      <obj_property name="ElementShortName">alu_result_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_result_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/uut/MEM_WB_Pipeline/write_reg_out" type="array">
+      <obj_property name="ElementShortName">write_reg_out[2:0]</obj_property>
+      <obj_property name="ObjectShortName">write_reg_out[2:0]</obj_property>
+   </wvobject>
+</wave_config>
